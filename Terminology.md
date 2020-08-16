@@ -7,11 +7,11 @@ This page lists all terminology used by Kestrel.
 + `Commands` - these are activated through the command palette, and are only executed on the currently open tab.
 + `Command Palette` - Kestrel's primary interface, a searchable and interactive list of commands
 
-## Runs At
+## Runs
 
-The `runs at` value specifies when a `background task` is injected into the page (developers, this corresponds to the [RunAt](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/extensionTypes/RunAt) value).
+The `runs` value specifies when a `background task` is injected into the page (developers, this corresponds to the [RunAt](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/extensionTypes/RunAt) value).
 
-`runs at` can have three values:
+`runs` can have three values:
 
 + `immediately` - when the page starts loading (`document_start`)
 + `loading` - when the page has finished loading almost everything but images and some other assets (`document_end`)
