@@ -1,0 +1,1 @@
+Kestrel is divided into two primary parts - the command palette ([[commands]]) and the page information ([[Page Information]]) popup.  The popup can be activated by pressing `Alt+Q`, and the command palette can be activated with `Alt+Shift+Q`.
