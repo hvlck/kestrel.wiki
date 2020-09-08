@@ -1,0 +1,1 @@
+This page currently serves as planning and documentation for Kestrel Query Language (or **KQL**).
