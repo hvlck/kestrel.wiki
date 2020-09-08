@@ -6,6 +6,7 @@
   </details>
 + [[General]]
   + [[Terminology]]
+  + [[Caveats]]
 + [[Usage]]
   + Menus
     + [[Page Information]]
