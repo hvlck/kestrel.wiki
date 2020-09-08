@@ -6,6 +6,7 @@ This page lists all terminology used by Kestrel.
 + `Background Tasks` - automated features that are automatically injected into every<sup>[1](#footnotes)</sup> page.
 + `Commands` - these are activated through the command palette, and are only executed on the currently open tab.
 + `Command Palette` - Kestrel's primary interface, a searchable and interactive list of commands
++ `Page action` - this is the icon that is contained within the URL bar
 
 ## Runs
 
