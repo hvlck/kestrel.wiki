@@ -1,1 +1,0 @@
-Kestrel's page action is the small icon that lives inside the URL bar.
