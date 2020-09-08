@@ -1,6 +1,8 @@
 + [[Meta]]
 + <details>
-    <summary>Commands</summary>
+     <summary>Commands</summary>
+     [[Commands]] | 
+     [[Background]]
   </details>
 + [[General]]
   + [[Terminology]]
