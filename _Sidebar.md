@@ -8,3 +8,5 @@
   + Menus
     + [[Page Information]]
 + [[Settings]]
++ [[Docs]]
+  + [[Searching]] - KQL spec (will be moved later)
