@@ -18,3 +18,9 @@ This page currently serves as planning and documentation for Kestrel Query Langu
 Just add a `-` before the rule; e.g. `-domain:github.com`.
 
 ## Escaping
+
+## Searching Metadata
+
+`metadata:author:{{name}}` - will exclude sites whose <meta name="{{author}}" /> tags don't match
+
+`metadata:title:{{title}}` - will exclude sites whose title doesn't match
